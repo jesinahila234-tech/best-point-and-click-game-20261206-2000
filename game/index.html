@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>守塔人的最后一夜 — The Keeper's Last Night</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #060c1e; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Songti SC', serif;
+    color: #f4ead8;
+  }
+  #game {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    display: block;
+    background: #0b1530;
+    cursor: default;
+  }
+  .hint {
+    max-width: 1280px;
+    padding: 10px 18px 16px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #b8c4d8;
+    text-align: center;
+  }
+  .hint b { color: #ffd166; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="hint">点按冒险 · <b>鼠标</b>点击场景、物品和对话推进剧情；<b>1 / 2</b> 选物品，<b>Esc</b> 收起，<b>空格</b>继续对话。<br>
+守塔人 Mara 要在黎明前点亮灯塔灯：先问问海鸥，再找钥匙、开门、取油、点灯。</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
